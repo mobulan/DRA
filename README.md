@@ -4,7 +4,7 @@ The code of the paper [Dynamic Rank Adaptation for Vision-Language Models](https
 
 ## Method
 
-![DRA](./../../../../Users/Mobulan/Documents/Papers/DynamicRank/图像/DRA.jpg)
+![DRA](DRA.jpg)
 
 ## Fast Start
 
@@ -27,4 +27,5 @@ This repository is mainly based on [CoOp](https://github.com/KaiyangZhou/CoOp), 
   year={2025}
 }
 ```
+
 
